@@ -1,0 +1,10 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 32.651 s <<< FAILURE! - in TestSuite
+cucumberOptions.TestNGRunner.runScenario["Search Experience for product in both Home and Offers Page", "Search and Place the Order for Products"](3)  Time elapsed: 26.835 s  <<< FAILURE!
+java.lang.AssertionError: expected [Cauliflower] but found [No data]
+
+cucumberOptions.TestNGRunner.runScenario["Search Experience for product in both Home and Offers Page", "Search and Place the Order for Products"](4)  Time elapsed: 26.961 s  <<< FAILURE!
+java.lang.AssertionError: expected [Brocolli] but found [No data]
+
