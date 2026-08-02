@@ -8,6 +8,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.testng.Assert;
 
 import io.cucumber.java.en.Given;
@@ -25,6 +27,7 @@ public class LandingPageStepDef
 	public String prodNameLandingPage;
 	TestContextSetUp testContextSetUp;
 	PageObjectManager pageObjectManager;
+	Logger log=LoggerFactory.getLogger(LandingPageStepDef.class);
 
 	// How to change the state of the variable from one Step Definition to another
 	// Step Definition?
@@ -52,7 +55,7 @@ public class LandingPageStepDef
 		testContextSetUp.genericUtils.applyWait(1000);
 		testContextSetUp.prodNameLandingPage = landingPage.getProductName().split("-")[0].trim();
 		//System.out.println("Shortname:" + shortname);
-		System.out.println("The extracted text of the desired product is : " + testContextSetUp.prodNameLandingPage);
+		log.info("The extracted text of the desired product is : " + testContextSetUp.prodNameLandingPage);
 	}
 	@When("User adds {string} items of the selected product to the cart")
 	public void user_adds_items_of_the_selected_product_to_the_cart(String quantity) {
